@@ -1,0 +1,7 @@
+/${group}
+/${message.key}
+/${message.value.toString()}
+/${partition}
+/${topic}
+/node_modules
+/{
